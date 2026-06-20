@@ -1,0 +1,17 @@
+
+@import "tailwindcss";
+
+@font-face {
+    font-family: "AzarMehr";
+    src: url('/src/font/AzarMehr-Regular.woff2') format('woff2');
+    font-weight: normal;
+    font-style: normal;
+}
+
+body {
+    font-family: "َAzarMehr", sans-serif;
+  }
+  
+  @theme {
+    --font-AzarMehr: "AzarMehr", sans-serif;
+  }

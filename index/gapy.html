@@ -1,0 +1,226 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>GapGPT</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+
+    <style>
+        @font-face {
+            font-family: 'AzarMehr';
+            src: url('/home/k-barzafshan/Downloads/AzarMehr/AzarMehr-Regular.woff2') format('woff2');
+            font-weight: 400;
+            font-style: normal;
+        }
+
+        body {
+            font-family: 'AzarMehr', sans-serif;
+        }
+
+        textarea {
+            field-sizing: content;
+        }
+    </style>
+</head>
+
+<body class="m-0 h-screen w-screen overflow-hidden bg-white text-sm">
+    <div class="flex h-screen w-screen">
+
+
+        <aside class="w-[260px] shrink-0 bg-[rgb(249,249,249)] flex flex-col">
+
+            <div class="h-14 flex items-center gap-3 px-3 pt-3">
+                <div>
+                    <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px"
+                        fill="#1f1f1f">
+                        <path d="M200-120q-33 0-56.5-23.5T120-200v-560q0-33 23.5-56.5T200-840h560q33 0 56.5 23.5T840-760v560q0 
+            33-23.5 56.5T760-120H200Zm0-80h320v-560H200v560Zm560 0v-560H600v560h160Z" />
+                    </svg>
+                </div>
+
+                <div class="material-icons text-[22px]">search</div>
+
+                <div class="mr-auto flex items-center gap-1 text-sm">
+                    <span>گفت و گو جدید</span>
+                    <svg xmlns="http://www.w3.org/2000/svg" height="22px" viewBox="0 -960 960 960" width="22px"
+                        fill="#1f1f1f">
+                        <path d="M200-120q-33 0-56.5-23.5T120-200v-560q0-33 23.5-56.5T200-840h357l-80 80H200v560h560v-278l80-80v358q0
+            33-23.5 56.5T760-120H200Zm280-360ZM360-360v-170l367-367q12-12 27-18t30-6q16 0 30.5 6t26.5 18l56 57q11 12 17 
+            26.5t6 29.5q0 15-5.5 29.5T897-728L530-360H360Z" />
+                    </svg>
+                </div>
+            </div>
+
+            <nav class="text-sm">
+                <div class="flex items-center gap-1 rounded-xl px-3 py-3 hover:bg-black/5 cursor-pointer">
+                    <svg xmlns="http://www.w3.org/2000/svg" height="22px" viewBox="0 -960 960 960" width="24px"
+                        fill="#1f1f1f">
+                        <path d="M183.5-183.5Q160-207 160-240t23.5-56.5Q207-320 240-320t56.5 23.5Q320-273 320-240t-23.5 56.5Q273-160
+240-160t-56.5-23.5Zm240 0Q400-207 400-240t23.5-56.5Q447-320 480-320t56.5 23.5Q560-273 560-240t-23.5 56.5Q513-160
+480-160t-56.5-23.5Zm240 0Q640-207 640-240t23.5-56.5Q687-320 720-320t56.5 23.5Q800-273 800-240t-23.5 56.5Q753-160
+720-160t-56.5-23.5Zm-480-240Q160-447 160-480t23.5-56.5Q207-560 240-560t56.5 23.5Q320-513 320-480t-23.5 56.5Q273-400 
+240-400t-56.5-23.5Zm240 0Q400-447 400-480t23.5-56.5Q447-560 480-560t56.5 23.5Q560-513 560-480t-23.5 56.5Q513-400 480-400t-56.5-23.5Zm240
+0Q640-447 640-480t23.5-56.5Q687-560 720-560t56.5 23.5Q800-513 800-480t-23.5 56.5Q753-400 720-400t-56.5-23.5Zm-480-240Q160-687 
+160-720t23.5-56.5Q207-800 240-800t56.5 23.5Q320-753 320-720t-23.5 56.5Q273-640 240-640t-56.5-23.5Zm240 0Q400-687 400-720t23.5-56.5Q447-800 
+480-800t56.5 23.5Q560-753 560-720t-23.5 56.5Q513-640 480-640t-56.5-23.5Zm240 0Q640-687 640-720t23.5-56.5Q687-800 720-800t56.5 23.5Q800-753
+800-720t-23.5 56.5Q753-640 720-640t-56.5-23.5Z" />
+                    </svg>
+                    </svg>
+                    <span>لیست مدل ها</span>
+                </div>
+
+                <div class="flex items-center gap-1 rounded-xl px-3 py-3 hover:bg-black/5 cursor-pointer">
+                    <svg xmlns="http://www.w3.org/2000/svg" height="22px" viewBox="0 -960 960 960" width="24px"
+                        fill="#1f1f1f">
+                        <path d="M200-120q-33 0-56.5-23.5T120-200v-560q0-33 23.5-56.5T200-840h560q33 0 56.5 23.5T840-760v560q0
+ 33-23.5 56.5T760-120H200Zm0-80h560v-560H200v560Zm40-80h480L570-480 450-320l-90-120-120 160Zm-40 80v-560 560Z" />
+                    </svg>
+
+                    <span>تولید تصویر</span>
+                </div>
+
+                <div class="flex items-center gap-1 rounded-xl px-3 py-3 hover:bg-black/5 cursor-pointer">
+                    <svg xmlns="http://www.w3.org/2000/svg" height="22px" viewBox="0 -960 960 960" width="24px"
+                        fill="#1f1f1f">
+                        <path d="M440-183v-274L200-596v274l240 139Zm80 0 240-139v-274L520-457v274Zm-40-343 237-137-237-137-237 137 237 
+137ZM160-252q-19-11-29.5-29T120-321v-318q0-22 10.5-40t29.5-29l280-161q19-11 40-11t40 11l280 161q19 11 29.5 29t10.5 
+40v318q0 22-10.5 40T800-252L520-91q-19 11-40 11t-40-11L160-252Zm320-228Z" />
+                    </svg>
+                    <span>دستیار ها</span>
+                </div>
+
+                <div class="flex items-center gap-1 rounded-xl px-3 py-3 hover:bg-black/5 cursor-pointer">
+                    <svg xmlns="http://www.w3.org/2000/svg" height="22px" viewBox="0 -960 960 960" width="24px"
+                        fill="#1f1f1f">
+                        <path
+                            d="M320-240 80-480l240-240 57 57-184 184 183 183-56 56Zm320 0-57-57 184-184-183-183 56-56 240 240-240 240Z" />
+                    </svg>
+                    <span>برنامه نویسی</span>
+                </div>
+
+                <div class="flex items-center gap-1 rounded-xl px-3 py-3 hover:bg-black/5 cursor-pointer">
+                    <svg xmlns="http://www.w3.org/2000/svg" height="22px" viewBox="0 -960 960 960" width="24px"
+                        fill="#1f1f1f">
+                        <path
+                            d="M560-320h80v-80h80v-80h-80v-80h-80v80h-80v80h80v80ZM160-160q-33 0-56.5-23.5T80-240v-480q0-33
+ 23.5-56.5T160-800h240l80 80h320q33 0 56.5 23.5T880-640v400q0 33-23.5 56.5T800-160H160Zm0-80h640v-400H447l-80-80H160v480Zm0 0v-480 480Z" />
+                    </svg>
+                    <span>پروژه جدید</span>
+                </div>
+
+                <div class="px-3 pt-4 text-sm text-zinc-700">
+                    گفت وگو ها
+                </div>
+            </nav>
+        </aside>
+
+
+        <div class="flex min-w-0 flex-1 flex-col bg-white">
+
+
+            <header class="h-14 shrink-0 flex items-center justify-between px-6 pt-3">
+                <!-- right -->
+                <div class="flex items-center">
+                    <select name="model" class="bg-transparent text-[17px] font-semibold outline-none">
+                        <option value="gapgpt">GapGPT-5.4</option>
+                        <option value="gemini">Gemini 3.1 pro</option>
+                        <option value="claude">Claude 4.6 sonnet</option>
+                        <option value="grok">grok 4</option>
+                    </select>
+                </div>
+
+                <!-- left -->
+                <div class="flex items-center gap-3">
+                    <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px"
+                        fill="#1f1f1f">
+                        <path d="M80-480v-160h80v160H80Zm0 400v-320h80v125l46-45h114v80h-80L80-80Zm320-160v-80h160v80H400Zm240 
+            0v-80h160v-80h80v80q0 33-23.5 56.5T800-240H640Zm160-240v-160h80v160h-80Zm0-239v-81H640v-80h160q33 0 56.5 
+            23.5T880-800v81h-80Zm-400-81v-80h160v80H400ZM80-719v-81q0-33 23.5-56.5T160-880h160v80H160v81H80Z" />
+                    </svg>
+                    <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px"
+                        fill="#1f1f1f">
+                        <path d="M234-276q51-39 114-61.5T480-360q69 0 132 22.5T726-276q35-41 54.5-93T800-480q0-133-93.5-226.5T480-800q-133
+         0-226.5 93.5T160-480q0 59 19.5 111t54.5 93Zm146.5-204.5Q340-521 340-580t40.5-99.5Q421-720 480-720t99.5 40.5Q620-639
+        620-580t-40.5 99.5Q539-440 480-440t-99.5-40.5ZM480-80q-83 0-156-31.5T197-197q-54-54-85.5-127T80-480q0-83 31.5-156T197-763q54-54
+        127-85.5T480-880q83 0 156 31.5T763-763q54 54 85.5 127T880-480q0 83-31.5 156T763-197q-54 54-127 85.5T480-80Zm100-95.5q47-15.5
+         86-44.5-39-29-86-44.5T480-280q-53 0-100 15.5T294-220q39 29 86 44.5T480-160q53 0 100-15.5ZM523-537q17-17 17-43t-17-43q-17-17-43-17t-43
+        17q-17 17-17 43t17 43q17 17 43 17t43-17Zm-43-43Zm0 360Z" />
+                    </svg>
+                </div>
+            </header>
+
+            <main class="flex-1 flex items-center justify-center px-4">
+                <div class="w-full max-w-[820px] flex flex-col items-center text-center -mt-12">
+
+                    <h1 class="text-[30px] font-bold leading-[44px] text-black">
+                        سلام کیمیا، چطور میتوانم کمک کنم؟
+                    </h1>
+
+                    <p class="mt-3 text-sm text-[#5d5d5d]">
+                        هم اکنون قدرت گرفته از GPT-5.4
+                    </p>
+
+                    <div class="mt-8 w-full max-w-[768px]">
+                        <div
+                            class="flex items-center gap-3 rounded-[28px] border border-[#0000000f] bg-[hsla(0,0%,91%,1)] px-3 py-2.5 shadow-[0_1px_3px_#00000014]">
+
+                            <button class="shrink-0 rounded-full p-1 hover:bg-black/5">
+                                <svg xmlns="http://www.w3.org/2000/svg" height="22px" viewBox="0 -960 960 960"
+                                    width="22px" fill="#1f1f1f">
+                                    <path d="M440-440H200v-80h240v-240h80v240h240v80H520v240h-80v-240Z" />
+                                </svg>
+                            </button>
+
+                            <textarea rows="1"
+                                class="min-h-[24px] max-h-40 flex-1 overflow-y-auto bg-transparent text-sm leading-6 outline-none placeholder:text-zinc-500"
+                                placeholder="سوال خود را بپرسید..."></textarea>
+
+                            
+                            <div class="flex items-center gap-2 shrink-0">
+                                <button class="rounded-full p-1 hover:bg-black/5">
+                                    <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960"
+                                        width="24px" fill="#1f1f1f">
+                                        <path d="M395-435q-35-35-35-85v-240q0-50 35-85t85-35q50 0 85 35t35 85v240q0 50-35 85t-85 35q-50 
+                    0-85-35Zm85-205Zm-40 520v-123q-104-14-172-93t-68-184h80q0 83 58.5 141.5T480-320q83 0 141.5-58.5T680-520h80q0
+                    105-68 184t-172 93v123h-80Zm68.5-371.5Q520-503 520-520v-240q0-17-11.5-28.5T480-800q-17 0-28.5 11.5T440-760v240q0
+                    17 11.5 28.5T480-480q17 0 28.5-11.5Z" />
+                                    </svg>
+                                </button>
+
+                                <button class="rounded-full p-1 hover:bg-black/5">
+                                    <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960"
+                                        width="24px" fill="#1f1f1f">
+                                        <path d="M289.75-530.29q7.75-7.79 7.75-19.71v-20q0-11.92-7.81-19.71-7.81-7.79-19.75-7.79-11.94 0-19.69 
+                    7.79-7.75 7.79-7.75 19.71v20q0 11.92 7.81 19.71 7.81 7.79 19.75 7.79 11.94 0 19.69-7.79Zm100 80q7.75-7.79
+                     7.75-19.71v-180q0-11.92-7.81-19.71-7.81-7.79-19.75-7.79-11.94 0-19.69 7.79-7.75 7.79-7.75 19.71v180q0 
+                     11.92 7.81 19.71 7.81 7.79 19.75 7.79 11.94 0 19.69-7.79Zm110 80q7.75-7.79 7.75-19.71v-340q0-11.92-7.81-19.71-7.81-7.79-19.75-7.79-11.94
+                    0-19.69 7.79-7.75 7.79-7.75 19.71v340q0 11.92 7.81 19.71 7.81 7.79 19.75 7.79 11.94 0 19.69-7.79Zm110-80q7.75-7.79
+                     7.75-19.71v-180q0-11.92-7.81-19.71-7.81-7.79-19.75-7.79-11.94 0-19.69 7.79-7.75 7.79-7.75 19.71v180q0 11.92 7.81 
+                     19.71 7.81 7.79 19.75 7.79 11.94 0 19.69-7.79Zm100-80q7.75-7.79 7.75-19.71v-20q0-11.92-7.81-19.71-7.81-7.79-19.75-7.79-11.94
+                      0-19.69 7.79-7.75 7.79-7.75 19.71v20q0 11.92 7.81 19.71 7.81 7.79 19.75 7.79 11.94 0 19.69-7.79ZM244-249l-90 90q-18 18-41
+                       8.27-23-9.74-23-34.77V-796q0-30.94 22.03-52.97Q134.06-871 165-871h630q30.94 0 52.97 22.03Q870-826.94 870-796v472q0
+                        30.94-22.03 52.97Q825.94-249 795-249H244Z" />
+                                    </svg>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </main>
+
+            <!-- Footer -->
+            <footer class="shrink-0 pb-2">
+                <div class="px-6 text-center text-[11px] leading-5 text-zinc-500">
+                    مدل‌های هوش‌مصنوعی می‌توانند اشتباه کنند، صحت اطلاعات مهم را بررسی کنید و از وارد کردن اطلاعات حساس
+                    بپرهیزید.
+                </div>
+            </footer>
+        </div>
+    </div>
+</body>
+
+</html>
